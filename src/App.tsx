@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Home from "./Pages/Home";
 import About from "./Pages/About";
+import FeaturedPage from "./Pages/FeaturedPage";
 import Contact from "./Pages/Contact";
 import Search from "./Pages/Search";
 import Categories from "./Pages/Categories";
@@ -24,6 +25,10 @@ function App() {
           path="/about"
           element={<About />}
         />
+        <Route
+  path="/featured"
+  element={<FeaturedPage />}
+/>
 
         <Route
           path="/contact"
